@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">My Portfolio</div>
+            <nav class="nav">
+                <a href="#about">About Me</a>
+                <a href="#projects">Projects</a>
+                <a href="#certificate">Certificate</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="card about-card">
+                    <h2>About Me</h2>
+                    <p>Hi, I’m a first-year B.Tech student in Data Science at Parul University, Vadodara. I am passionate about exploring the world of data, problem-solving, and building a strong foundation in programming, mathematics, and analytical thinking. As I begin my academic journey, I’m eager to learn cutting-edge technologies like machine learning, artificial intelligence, and big data, while also applying my knowledge to practical projects.
+
+I believe in continuous learning and innovation, and I aim to grow into a skilled data professional who can transform raw data into meaningful insights that create real-world impact.</p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills-grid">
+                    <span class="badge badge-html">HTML</span>
+                    <span class="badge badge-css">CSS</span>
+                    <span class="badge badge-js">SQL</span>
+                    <span class="badge badge-py">Python</span>
+                    <span class="badge badge-ds">Data Science</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <h3>Project One</h3>
+                        <p>A short description of the project highlighting the problem it solves and the tech used.</p>
+                        <a class="btn" href="#" target="_blank" rel="noopener">View Project</a>
+                    </article>
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <h3>Project Two</h3>
+                        <p>A short description of the project highlighting the problem it solves and the tech used.</p>
+                        <a class="btn" href="#" target="_blank" rel="noopener">View Project</a>
+                    </article>
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <h3>Project Three</h3>
+                        <p>A short description of the project highlighting the problem it solves and the tech used.</p>
+                        <a class="btn" href="#" target="_blank" rel="noopener">View Project</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificate Section -->
+        <section id="certificate" class="section">
+            <div class="container">
+                <h2 class="section-title">Certificate</h2>
+                <div class="certificate-wrapper">
+                    <img src="certificate.png" alt="Certificate" class="certificate-img" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+                <form class="card contact-card" action="#" method="post" onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>© 2025 Harshit Mandale | Designed with ❤️</p>
+            <div class="socials">
+                <a class="social-icon" href="https://www.linkedin.com/in/harshit-mandale-a17179375/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.784 1.764-1.75 1.764zm13.5 11.268h-3v-5.604c0-1.337-.026-3.059-1.865-3.059-1.867 0-2.154 1.459-2.154 2.965v5.698h-3v-10h2.881v1.367h.041c.401-.762 1.379-1.565 2.84-1.565 3.038 0 3.6 2.001 3.6 4.604v5.594z"/>
+                    </svg>
+                </a>
+                <a class="social-icon" href="harshitmandale2007@gmail.com" aria-label="Email">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                        <path d="M12 13.065l-11.985-7.065h23.97l-11.985 7.065zm0 2.135l-12-7.2v13h24v-13l-12 7.2z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+
